@@ -2,7 +2,7 @@
 
 Advent of Code is an Advent calendar of small programming puzzles for a variety of skill levels that can be solved in any programming language you like. Here, you'll find my attempts at solving those puzzles using everyone's favorite Javascript.
 
-### Days Completed
+## Days Completed
 This is the progress for days that have both the parts solved and uploaded on this repository. Years not mentioned don't have any solutions uploaded.
 
 | Year | Progress |
@@ -12,8 +12,9 @@ This is the progress for days that have both the parts solved and uploaded on th
 |2023| ![AOC 2023 Progress](https://progress-bar.xyz/40/?title=10%2F25%20)|
 |2024| ![AOC 2024 Progress](https://progress-bar.xyz/100/?title=25%2F25%20)|
 |2025| ![AOC 2025 Progress](https://progress-bar.xyz/66/?title=8%2F12%20)|
+|2026| ![AOC 2026 Progress](https://progress-bar.xyz/8/?title=1%2F12%20)|
 
-### Automation Script
+## Automation Script
 You can use the `prepare.js` file to make folders, load template, and fetch input automatically for any of the days. Run it using `node prepare.js YYYY-DD`.
 You need to have your session token and set it in config.json.
 
@@ -25,9 +26,14 @@ There will be three files made when it runs successfully:
 - `P2.js`: Solution template for part two.
 - `in.dat`: User specific input used in both the parts.
 
-### Few Reminders
-Make sure you have at the very least attempted the puzzles beforehand if not already submitted the answers. I appreciate and encourage anyone who's looking to improving their own solutions by comparing approaches or researching about tricks. However, there is a fine line between researching ideas and using the answer by someone else. If you photocopy a crossword solution then what have you really achieved?
+## Few Reminders
+### Try it yourself
+ Make sure you have at the very least attempted the puzzles beforehand if not already submitted the answers. I appreciate and encourage anyone who's looking to improving their own solutions by comparing approaches or researching about tricks. However, there is a fine line between researching ideas and using the answer by someone else. If you photocopy a crossword solution then what have you really achieved?
 
+### LLMs and AI assistance
+This repository was setup before the advent of LLMs and AI assistance tools and I intend to keep the spirit of the challenge alive by not using such tools for any usecase including menial ones like formatting or README.md. Every solution here is handwritten (artisanal?) while all the tool usage is disabled. I suggest you do the same. AI detox can be fun sometimes!
+
+### Lack of quality
 Also, just a heads up, there's an evident lack of code craftsmanship here. My solutions are more like hacky scripts to find the solution as fast as possible rather than ones following the most optimal method or code conventions. However, I have made it as readable as possible.
 
 
